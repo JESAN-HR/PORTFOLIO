@@ -1,0 +1,38 @@
+# Dependencies and build output
+node_modules/
+/dist/
+/coverage/
+*.log
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+.vercel/
+
+# Private notes, drafts and unused photos
+/src/content/sourceNotes.js
+/private/
+/assets/profile0.jpg
+
+# Only the published CV belongs in the repository
+/cv/*
+!/cv/README.md
+!/cv/JESAN.pdf
+
+# Editor, OS and backup files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.bak
+*.swp
+*~
